@@ -32,6 +32,7 @@ export function Footer() {
     { href: "/jsmdc" as const, logo: "/jsmdc-logo.png", alt: "JSMDC Logo" },
     { href: "/awareness" as const, logo: "/cap.png", alt: "CAP Logo" },
     { href: "/scholarships" as const, logo: "/masp.png", alt: "MASP Logo" },
+    { href: "/codican-minds-lab" as const, logo: "/codican-logo.jpg", alt: "Codican Minds Lab Logo" },
   ];
 
   return (
@@ -130,6 +131,7 @@ export function Footer() {
                 { href: "/jsmdc", label: t('links.jsmdc') },
                 { href: "/sarc", label: t('links.sarc') },
                 { href: "/scholarships", label: t('links.scholarships') },
+                { href: "/codican-minds-lab", label: t('links.codican') },
                 { href: "/awareness", label: t('links.awareness') },
                 { href: "/gallery", label: t('links.gallery') },
                 { href: "/donate", label: tc('donate_zakat') },

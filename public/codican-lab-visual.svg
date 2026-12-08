@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Codican Minds Lab Software Engineering Environment">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.65" />
+    </pattern>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="600" fill="url(#bgGrad)" />
+  <rect width="1200" height="600" fill="url(#grid)" />
+
+  <!-- Subtle Structural Accent Glow -->
+  <circle cx="960" cy="140" r="240" fill="#1D4ED8" opacity="0.12" />
+  <circle cx="240" cy="480" r="200" fill="#0284C7" opacity="0.09" />
+
+  <!-- Main Code Editor Window -->
+  <g transform="translate(180, 68)">
+    <!-- Window Frame -->
+    <rect x="0" y="0" width="840" height="464" rx="16" fill="url(#winBg)" stroke="#334155" stroke-width="1.5" />
+
+    <!-- Window Titlebar -->
+    <path d="M 16 0 H 824 A 16 16 0 0 1 840 16 V 44 H 0 V 16 A 16 16 0 0 1 16 0 Z" fill="#1E293B" />
+    <line x1="0" y1="44" x2="840" y2="44" stroke="#334155" stroke-width="1" />
+
+    <!-- Window Traffic Dots -->
+    <circle cx="24" cy="22" r="5.5" fill="#EF4444" opacity="0.85" />
+    <circle cx="44" cy="22" r="5.5" fill="#F59E0B" opacity="0.85" />
+    <circle cx="64" cy="22" r="5.5" fill="#10B981" opacity="0.85" />
+
+    <!-- Active Tab -->
+    <rect x="96" y="8" width="184" height="36" rx="8" fill="#111827" />
+    <text x="118" y="30" fill="#E2E8F0" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="600">curriculum.ts</text>
+    <text x="298" y="30" fill="#64748B" font-family="Consolas, 'Courier New', monospace" font-size="13">algorithms.py</text>
+
+    <!-- Sidebar Gutter -->
+    <line x1="60" y1="44" x2="60" y2="464" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Line Numbers -->
+    <g fill="#475569" font-family="Consolas, 'Courier New', monospace" font-size="14" text-anchor="end">
+      <text x="44" y="86">01</text>
+      <text x="44" y="116">02</text>
+      <text x="44" y="146">03</text>
+      <text x="44" y="176">04</text>
+      <text x="44" y="206">05</text>
+      <text x="44" y="236">06</text>
+      <text x="44" y="266">07</text>
+      <text x="44" y="296">08</text>
+      <text x="44" y="326">09</text>
+      <text x="44" y="356">10</text>
+      <text x="44" y="386">11</text>
+      <text x="44" y="416">12</text>
+    </g>
+
+    <!-- Highlighted Active Line -->
+    <rect x="61" y="216" width="778" height="28" fill="#1E293B" opacity="0.45" />
+
+    <!-- Clean Code Content -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="15">
+      <text x="82" y="86">
+        <tspan fill="#64748B">// Codican Minds Lab — Practical Computer Science</tspan>
+      </text>
+      <text x="82" y="116">
+        <tspan fill="#38BDF8">export interface</tspan>
+        <tspan fill="#F8FAFC"> LearningTrack </tspan>
+        <tspan fill="#94A3B8">{</tspan>
+      </text>
+      <text x="110" y="146">
+        <tspan fill="#E2E8F0">initiative:</tspan>
+        <tspan fill="#34D399"> &quot;Codican Minds Lab&quot;</tspan>
+        <tspan fill="#94A3B8">;</tspan>
+      </text>
+      <text x="110" y="176">
+        <tspan fill="#E2E8F0">durationMonths:</tspan>
+        <tspan fill="#FBBF24"> 3</tspan>
+        <tspan fill="#94A3B8">;</tspan>
+      </text>
+      <text x="110" y="206">
+        <tspan fill="#E2E8F0">pillars:</tspan>
+        <tspan fill="#94A3B8"> [</tspan>
+        <tspan fill="#34D399">&quot;Learn&quot;</tspan>
+        <tspan fill="#94A3B8">, </tspan>
+        <tspan fill="#34D399">&quot;Build&quot;</tspan>
+        <tspan fill="#94A3B8">, </tspan>
+        <tspan fill="#34D399">&quot;Empower&quot;</tspan>
+        <tspan fill="#94A3B8">];</tspan>
+      </text>
+      <text x="82" y="236">
+        <tspan fill="#94A3B8">}</tspan>
+      </text>
+
+      <text x="82" y="296">
+        <tspan fill="#38BDF8">function</tspan>
+        <tspan fill="#60A5FA"> empowerStudent</tspan>
+        <tspan fill="#94A3B8">(</tspan>
+        <tspan fill="#E2E8F0">skills: </tspan>
+        <tspan fill="#38BDF8">string</tspan>
+        <tspan fill="#94A3B8">[]) {</tspan>
+      </text>
+      <text x="110" y="326">
+        <tspan fill="#38BDF8">const</tspan>
+        <tspan fill="#E2E8F0"> foundation = skills.</tspan>
+        <tspan fill="#60A5FA">map</tspan>
+        <tspan fill="#94A3B8">((</tspan>
+        <tspan fill="#E2E8F0">module</tspan>
+        <tspan fill="#94A3B8">) =&gt; </tspan>
+        <tspan fill="#60A5FA">buildProject</tspan>
+        <tspan fill="#94A3B8">(</tspan>
+        <tspan fill="#E2E8F0">module</tspan>
+        <tspan fill="#94A3B8">));</tspan>
+      </text>
+      <text x="110" y="356">
+        <tspan fill="#38BDF8">return</tspan>
+        <tspan fill="#94A3B8"> { </tspan>
+        <tspan fill="#E2E8F0">status:</tspan>
+        <tspan fill="#34D399"> &quot;ready&quot;</tspan>
+        <tspan fill="#94A3B8">, </tspan>
+        <tspan fill="#E2E8F0">portfolio: foundation</tspan>
+        <tspan fill="#94A3B8"> };</tspan>
+      </text>
+      <text x="82" y="386">
+        <tspan fill="#94A3B8">}</tspan>
+      </text>
+    </g>
+
+    <!-- Terminal Footer Strip inside Window -->
+    <line x1="60" y1="418" x2="840" y2="418" stroke="#1E293B" stroke-width="1" />
+    <text x="82" y="444" font-family="Consolas, 'Courier New', monospace" font-size="13">
+      <tspan fill="#10B981">➜</tspan>
+      <tspan fill="#38BDF8"> codican-lab</tspan>
+      <tspan fill="#94A3B8"> $ </tspan>
+      <tspan fill="#E2E8F0">run build --verify</tspan>
+      <tspan fill="#10B981">  ✓ Compiled successfully</tspan>
+    </text>
+  </g>
+</svg>

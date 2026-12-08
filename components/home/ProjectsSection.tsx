@@ -33,6 +33,13 @@ const programs = [
     image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=1200&auto=format&fit=crop",
     href: "/scholarships" as const,
   },
+  {
+    id: "codican",
+    logo: "/codican-logo.jpg",
+    image: "/codican-lab-visual.svg",
+    href: "/codican-minds-lab" as const,
+    hasExtendedInfo: true,
+  },
 ];
 
 export function ProjectsSection() {
@@ -56,6 +63,18 @@ export function ProjectsSection() {
           {programs.map((program) => {
             const title = t(`${program.id}.title`);
             const services = t.raw(`${program.id}.services`) as string[];
+            const category = "hasExtendedInfo" in program && program.hasExtendedInfo
+              ? t(`${program.id}.category`)
+              : null;
+            const headline = "hasExtendedInfo" in program && program.hasExtendedInfo
+              ? t(`${program.id}.headline`)
+              : null;
+            const description = "hasExtendedInfo" in program && program.hasExtendedInfo
+              ? t(`${program.id}.description`)
+              : null;
+            const ctaLabel = "hasExtendedInfo" in program && program.hasExtendedInfo
+              ? t(`${program.id}.explore_btn`)
+              : t("explore_btn");
 
             return (
               <article
@@ -72,7 +91,12 @@ export function ProjectsSection() {
                     className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-gray-950/45 to-transparent" />
-                  <div className="absolute bottom-4 left-4 flex h-14 w-14 items-center justify-center rounded-xl border border-white/80 bg-white p-2 shadow-sm sm:bottom-5 sm:left-5">
+                  {category && (
+                    <span className="absolute top-4 right-4 rtl:right-auto rtl:left-4 rounded-full border border-white/25 bg-gray-950/65 px-3 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                      {category}
+                    </span>
+                  )}
+                  <div className="absolute bottom-4 left-4 rtl:left-auto rtl:right-4 flex h-14 w-14 items-center justify-center rounded-xl border border-white/80 bg-white p-2 shadow-sm sm:bottom-5 sm:left-5 rtl:sm:left-auto rtl:sm:right-5">
                     <Image
                       src={program.logo}
                       alt=""
@@ -88,6 +112,16 @@ export function ProjectsSection() {
                   <h3 className="font-heading text-xl font-semibold leading-snug text-gray-900 sm:text-2xl">
                     {title}
                   </h3>
+                  {headline && (
+                    <p className="mt-1.5 text-sm font-semibold text-[var(--color-primary)]">
+                      {headline}
+                    </p>
+                  )}
+                  {description && (
+                    <p className="mt-2 text-sm leading-relaxed text-gray-600">
+                      {description}
+                    </p>
+                  )}
                   <ul className="mt-4 flex flex-wrap gap-2">
                     {services.slice(0, 2).map((service) => (
                       <li
@@ -102,7 +136,7 @@ export function ProjectsSection() {
                     href={program.href}
                     className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-[var(--color-primary)] hover:text-[var(--color-primary-dark)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-primary)]"
                   >
-                    {t("explore_btn")}
+                    {ctaLabel}
                     <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
                   </Link>
                 </div>

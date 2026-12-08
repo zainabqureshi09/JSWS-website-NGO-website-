@@ -25,6 +25,8 @@
     "jsmdc_full": "Jamila Sultan Medical & Dental Centre (JSMDC)",
     "sarc_full": "Sultan Ahmed Rehabilitation Centre (SARC)",
     "masp_full": "Muhammad Aslam Scholarship Program (MASP)",
+    "codican_full": "Codican Minds Lab",
+    "codican_desc": "Education & Technology",
     "dialysis": "Dialysis Centre (Coming Soon)",
     "donate_dropdown": "Donate",
     "zakat": "Zakat",
@@ -189,6 +191,7 @@
       "jsmdc": "JSMDC Medical Centre",
       "sarc": "SARC Autism & Rehab",
       "scholarships": "Muhammad Aslam Scholarship Program (MASP)",
+      "codican": "Codican Minds Lab",
       "awareness": "Health Awareness Drives",
       "gallery": "Photo Gallery",
       "general": "General Consultation",
@@ -390,6 +393,7 @@
       "amtf": "Laboratory",
       "fp": "Family Planning",
       "masp": "Education",
+      "codican": "Education & Technology",
       "awareness": "Community Health"
     },
     "jsmdc": {
@@ -455,6 +459,19 @@
         "Medical Camps",
         "Community Activities",
         "Seminars"
+      ]
+    },
+    "codican": {
+      "title": "Codican Minds Lab",
+      "category": "Education & Technology",
+      "headline": "Empowering Minds Through Technology",
+      "description": "Codican Minds Lab is an educational and technology initiative dedicated to empowering students through practical computer science education, programming, coding and digital skills development.",
+      "explore_btn": "Explore Initiative",
+      "services": [
+        "Computer Science & Coding",
+        "Digital Skills Development",
+        "Practical Programming",
+        "Three-Month Course Structure"
       ]
     },
     "future": {
@@ -572,6 +589,149 @@
       "helpline": "Helpline: +92 307 2021882",
       "timing": "Monday to Saturday",
       "sponsorBtn": "Sponsor a Needy Patient Today"
+    }
+  },
+  "CodicanPage": {
+    "hero": {
+      "badge": "Education & Technology",
+      "title": "Codican Minds Lab",
+      "headline": "Empowering Minds Through Technology",
+      "desc": "Codican Minds Lab is an educational and technology initiative dedicated to empowering students through practical computer science education, programming, coding and digital skills development.",
+      "enrollBtn": "Inquire About Enrollment",
+      "supportBtn": "Support Educational Initiatives"
+    },
+    "mission": {
+      "badge": "Introduction & Mission",
+      "title": "Bridging Opportunity Through Practical Computing",
+      "intro": "Operating under Jamila Sultan Welfare Society (JSWS), Codican Minds Lab extends our commitment to community upliftment into digital literacy and software education. We equip learners with foundational and applied technical capabilities needed in a modern digital economy.",
+      "missionTitle": "Our Mission",
+      "missionDesc": "To empower students with structured, hands-on computer science education, coding proficiency, and problem-solving skills in a supportive and accessible learning environment.",
+      "approachTitle": "Applied Learning Philosophy",
+      "approachDesc": "Guided by the principle of Learn, Build, and Empower, every module emphasizes writing real code, understanding core computational concepts, and building practical digital projects."
+    },
+    "objectives": {
+      "badge": "Educational Objectives",
+      "title": "Core Learning Goals",
+      "subtitle": "Structured competencies designed to build confident, independent problem solvers.",
+      "items": {
+        "computational": {
+          "title": "Computational Thinking",
+          "desc": "Develop logical reasoning, algorithmic problem decomposition, and structured analytical thinking."
+        },
+        "programming": {
+          "title": "Programming & Coding Proficiency",
+          "desc": "Build fluency in writing clean, functional code through regular lab exercises and guided coding practice."
+        },
+        "digital": {
+          "title": "Essential Digital Literacy",
+          "desc": "Master modern development workflows, software tools, and responsible digital skills for academic and career growth."
+        },
+        "project": {
+          "title": "Project-Based Execution",
+          "desc": "Translate theoretical computer science knowledge into working applications and demonstrable student portfolios."
+        }
+      }
+    },
+    "programs": {
+      "badge": "Learning Tracks",
+      "title": "Programs & Learning Opportunities",
+      "subtitle": "Focused educational pathways tailored for students building their foundation in technology.",
+      "items": {
+        "cs": {
+          "tag": "Core Foundation",
+          "title": "Computer Science Fundamentals",
+          "desc": "Introduction to how computers process information, data representation, algorithmic logic, and software architecture basics."
+        },
+        "coding": {
+          "tag": "Hands-On Coding",
+          "title": "Programming & Software Development",
+          "desc": "Practical training in core programming constructs—variables, control structures, functions, data structures, and debugging."
+        },
+        "web": {
+          "tag": "Applied Building",
+          "title": "Web & Interactive Technologies",
+          "desc": "Creating responsive, standards-compliant digital interfaces and interactive web applications from the ground up."
+        },
+        "skills": {
+          "tag": "Career Readiness",
+          "title": "Digital Skills & Technical Workflows",
+          "desc": "Essential technical productivity, collaborative code management, technical documentation, and problem-solving workshops."
+        }
+      }
+    },
+    "structure": {
+      "badge": "Curriculum Roadmap",
+      "title": "Three-Month Course Structure",
+      "subtitle": "A progressive 12-week learning framework moving students from core fundamentals to independent project delivery.",
+      "months": {
+        "m1": {
+          "phase": "Month 01 • Weeks 1–4",
+          "title": "Foundations & Computational Logic",
+          "desc": "Establishing digital fluency, understanding core computer science principles, and writing initial programs using fundamental syntax and logic.",
+          "points": [
+            "Digital environment setup & essential computing concepts",
+            "Algorithmic thinking, flowcharts & logical problem solving",
+            "Core programming syntax, variables, conditions & loops"
+          ]
+        },
+        "m2": {
+          "phase": "Month 02 • Weeks 5–8",
+          "title": "Applied Programming & Building",
+          "desc": "Deepening coding capabilities through modular programming, structured data handling, and interactive application components.",
+          "points": [
+            "Functions, modular code organization & error debugging",
+            "Working with structured data & user interfaces",
+            "Weekly guided lab assignments & code reviews"
+          ]
+        },
+        "m3": {
+          "phase": "Month 03 • Weeks 9–12",
+          "title": "Capstone Project & Practical Mastery",
+          "desc": "Synthesizing learned skills to plan, build, test, and present a complete practical software project.",
+          "points": [
+            "End-to-end capstone project planning & architecture",
+            "Hands-on development, testing & iterative refinement",
+            "Final project demonstration & technical readiness review"
+          ]
+        }
+      }
+    },
+    "enrollment": {
+      "badge": "Admissions & Participation",
+      "title": "Student Enrollment Information",
+      "subtitle": "How prospective students and parents can learn about upcoming cohorts and register interest.",
+      "whoTitle": "Who Can Apply",
+      "whoDesc": "Open to motivated students eager to learn computer science, programming, and practical digital skills—from beginners taking their first steps in coding to learners strengthening their technical foundation.",
+      "points": [
+        "No prior programming background required for foundational cohorts",
+        "Commitment to regular attendance across the three-month course duration",
+        "Active participation in hands-on lab sessions and project assignments",
+        "Cohort schedules and seat availability confirmed directly by the JSWS team"
+      ],
+      "stepsTitle": "Enrollment Process",
+      "steps": {
+        "s1": {
+          "title": "Submit Registration Inquiry",
+          "desc": "Reach out through the JSWS contact page, helpline, or visit our center in person to express interest in the upcoming batch."
+        },
+        "s2": {
+          "title": "Orientation & Placement",
+          "desc": "Our academic coordinators review student background and share current batch timings and orientation details."
+        },
+        "s3": {
+          "title": "Confirm Enrollment",
+          "desc": "Complete student registration formalities with the JSWS office to begin your three-month learning journey."
+        }
+      }
+    },
+    "cta": {
+      "badge": "Get Started",
+      "title": "Contact & Registration",
+      "desc": "Interested in enrolling as a student, inquiring about upcoming batch schedules, or supporting Codican Minds Lab? Connect with the Jamila Sultan Welfare Society team today.",
+      "registerBtn": "Contact for Registration",
+      "visitTitle": "JSWS Center & Helpline",
+      "address": "P-66 - 15 A, Sector 31A, Allah Wala Town, Korangi, Karachi, 74900, Pakistan",
+      "hours": "Monday to Saturday"
     }
   }
 }

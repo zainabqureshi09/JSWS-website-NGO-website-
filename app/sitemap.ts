@@ -20,6 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/jsmdc',
     '/sarc',
     '/scholarships',
+    '/codican-minds-lab',
     '/awareness',
     '/donate',
     '/contact',
